@@ -1,0 +1,5 @@
+{
+  "name": "Image to PDF Converter",
+  "description": "A web-based tool to convert JPG, PNG, and other image formats into a single PDF document. Users can upload multiple images, reorder them using drag-and-drop, and download the final PDF file.",
+  "requestFramePermissions": []
+}
